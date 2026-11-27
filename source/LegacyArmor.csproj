@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>LegacyArmor.Server</AssemblyName>
+    <Version>1.4.0</Version>
+    <AssemblyVersion>1.4.0.0</AssemblyVersion>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(SptServerDir)/SPTarkov*.dll;$(SptServerDir)/SemanticVersioning.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <Target Name="CheckSpt" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(SptServerDir)/SPTarkov.Server.Core.dll')" Text="Set SptServerDir to your SPT_Runtime folder." />
+  </Target>
+</Project>

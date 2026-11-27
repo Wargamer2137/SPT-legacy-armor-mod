@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "fullThoraxCoverage": true,
+  "fullHelmetCoverage": true,
+  "protectNeck": true,
+  "protectStomach": true,
+  "fullFaceShieldCoverage": false,
+  "verbose": false,
+  "fullHeavyArmCoverage": true
+}

@@ -1,0 +1,10 @@
+C:\Users\oskar\Desktop\New folder (26)\New folder\New folder\build\client\LegacyArmor.Client.deps.json
+C:\Users\oskar\Desktop\New folder (26)\New folder\New folder\build\client\LegacyArmor.Client.dll
+C:\Users\oskar\Desktop\New folder (26)\New folder\New folder\build\client\LegacyArmor.Client.pdb
+C:\Users\oskar\Desktop\New folder (26)\New folder\New folder\client\obj\Release\netstandard2.1\LegacyArmor.Client.csproj.AssemblyReference.cache
+C:\Users\oskar\Desktop\New folder (26)\New folder\New folder\client\obj\Release\netstandard2.1\LegacyArmor.Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oskar\Desktop\New folder (26)\New folder\New folder\client\obj\Release\netstandard2.1\LegacyArmor.Client.AssemblyInfoInputs.cache
+C:\Users\oskar\Desktop\New folder (26)\New folder\New folder\client\obj\Release\netstandard2.1\LegacyArmor.Client.AssemblyInfo.cs
+C:\Users\oskar\Desktop\New folder (26)\New folder\New folder\client\obj\Release\netstandard2.1\LegacyArmor.Client.csproj.CoreCompileInputs.cache
+C:\Users\oskar\Desktop\New folder (26)\New folder\New folder\client\obj\Release\netstandard2.1\LegacyArmor.Client.dll
+C:\Users\oskar\Desktop\New folder (26)\New folder\New folder\client\obj\Release\netstandard2.1\LegacyArmor.Client.pdb
